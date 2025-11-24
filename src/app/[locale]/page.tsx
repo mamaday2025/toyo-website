@@ -27,10 +27,7 @@ export default async function Home({
 
         {/* Text overlay */}
         <div className="relative z-10 flex flex-col items-center justify-center h-full px-4 sm:px-6">
-          {/* Locale-specific subheadline */}
-          <p className="hero-subheadline text-center max-w-3xl mb-5 md:mb-8">
-            {dict.hero.subheadline}
-          </p>
+          {/* Hero content removed - clean minimal design */}
         </div>
       </section>
     </div>
