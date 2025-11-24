@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Merriweather } from "next/font/google";
+import { Inter, Playfair_Display, Noto_Sans } from "next/font/google";
 import "../globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
@@ -10,9 +10,15 @@ const inter = Inter({
   subsets: ["latin"],
 });
 
-const merriweather = Merriweather({
-  variable: "--font-merriweather",
-  weight: ["300", "400", "700", "900"],
+const playfairDisplay = Playfair_Display({
+  variable: "--font-playfair",
+  weight: ["400", "500", "600", "700"],
+  subsets: ["latin"],
+});
+
+const notoSans = Noto_Sans({
+  variable: "--font-noto-sans",
+  weight: ["300", "400", "500", "600"],
   subsets: ["latin"],
 });
 
@@ -59,7 +65,7 @@ export default async function RootLayout({
         <meta name="theme-color" content="#f5f2ed" />
       </head>
       <body
-        className={`${inter.variable} ${merriweather.variable} antialiased min-h-screen flex flex-col`}
+        className={`${inter.variable} ${playfairDisplay.variable} ${notoSans.variable} antialiased min-h-screen flex flex-col`}
       >
         <Header locale={validLocale} />
         <main className="flex-1">{children}</main>

@@ -16,6 +16,16 @@ export default async function AboutPage({
                     {dict.about.title}
                 </h1>
 
+                {/* Brand Story Section */}
+                <div className="mb-10 md:mb-12 pb-8 md:pb-10 border-b border-zinc-200">
+                    <h2 className="text-xl md:text-2xl font-medium text-zinc-800 mb-4">
+                        {dict.about.brandStory.title}
+                    </h2>
+                    <p className="text-base md:text-lg text-zinc-700 leading-relaxed italic">
+                        {dict.about.brandStory.content}
+                    </p>
+                </div>
+
                 {/* Introduction */}
                 <div className="space-y-6 md:space-y-8 text-zinc-700 leading-relaxed">
                     <p className="text-base md:text-lg whitespace-pre-line">

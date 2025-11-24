@@ -9,8 +9,12 @@ export const dictionaries = {
     zh: {
         nav: { about: "關於我們", products: "產品與方案", contact: "聯絡我們" },
         hero: {
-            tagline: "漂浮般的舒適。木質的温度。帶來更輕盈的睡眠體驗。",
-            taglineEn: "Light as air. Warm as wood. Made for better rest."
+            headline: "DREAM. REST. FLOAT.",
+            subheadline: "漂浮般的輕盈、木質的溫度，帶來舒適的睡眠體驗。",
+            cta: {
+                primary: "View Products & Solutions",
+                secondary: "Learn more about Toyo"
+            }
         },
         products: {
             title: "產品與方案",
@@ -18,6 +22,10 @@ export const dictionaries = {
         },
         about: {
             title: "關於 Toyo",
+            brandStory: {
+                title: "品牌理念",
+                content: "漂浮般的舒適．木質的溫度．帶來更輕盈的睡眠體驗。"
+            },
             intro: "Toyo 專注於日系家具 OEM／ODM 生產，擅長木製床架、收納家具與機能型床具。",
             paragraph1: "我們的團隊長期服務日本品牌，熟悉 JIS 規格、F☆☆☆☆ 等級、量產品質管理與長期供貨要求。從企劃討論、樣板開發，到量產追蹤與出口檢驗，都由同一組成員負責，讓客戶可以放心把「床與睡眠」交給我們。",
             specialtiesTitle: "我們擅長的領域：",
@@ -75,8 +83,12 @@ export const dictionaries = {
     ja: {
         nav: { about: "会社案内", products: "製品・ソリューション", contact: "お問い合わせ" },
         hero: {
-            tagline: "浮かぶような心地よさ。木の温もりと、やさしい眠り。",
-            taglineEn: "Light as air. Warm as wood. Made for better rest."
+            headline: "DREAM. REST. FLOAT.",
+            subheadline: "雲のような軽さと木のぬくもりで、やさしい眠りを届けます。",
+            cta: {
+                primary: "View Products & Solutions",
+                secondary: "Learn more about Toyo"
+            }
         },
         products: {
             title: "製品・ソリューション",
@@ -84,6 +96,10 @@ export const dictionaries = {
         },
         about: {
             title: "Toyo について",
+            brandStory: {
+                title: "ブランド理念",
+                content: "浮かぶような心地よさ．木のぬくもりと．やさしい眠り。"
+            },
             intro: "Toyo は、日本向け家具の OEM／ODM 生産を中心とした工場パートナーです。\n木製ベッドフレーム、収納家具、機能性ベッドを得意とし、日本のお客様と一緒に企画段階から量産・出荷まで伴走します。",
             paragraph1: "長年にわたり日本市場向けの案件を担当しており、JIS 規格や F☆☆☆☆ グレード、量産時の品質管理、長期的な安定供給体制を重視しています。試作、量産立ち上げ、検品・梱包、輸出スケジュールまで、一貫して同じチームが対応します。",
             specialtiesTitle: "主な対応分野：",
@@ -141,8 +157,12 @@ export const dictionaries = {
     en: {
         nav: { about: "About", products: "Products & Solutions", contact: "Contact" },
         hero: {
-            tagline: "Light as air. Warm as wood. Made for better rest.",
-            taglineEn: "Light as air. Warm as wood. Made for better rest."
+            headline: "DREAM. REST. FLOAT.",
+            subheadline: "Weightless comfort and the warmth of wood, crafted for better sleep.",
+            cta: {
+                primary: "View Products & Solutions",
+                secondary: "Learn more about Toyo"
+            }
         },
         products: {
             title: "Products & Solutions",
@@ -150,6 +170,10 @@ export const dictionaries = {
         },
         about: {
             title: "About Toyo",
+            brandStory: {
+                title: "Brand Philosophy",
+                content: "Light as air. Warm as wood. Made for better rest."
+            },
             intro: "Toyo is an OEM / ODM manufacturing partner focused on Japanese-style furniture.\nWe specialize in wooden bed frames, storage beds, functional care beds, mattresses and foam products.",
             paragraph1: "With long experience serving Japanese brands, we understand JIS standards, F☆☆☆☆ requirements, mass-production quality control and the need for stable long-term supply. The same team follows each project from concept and sampling to production, inspection and export.",
             specialtiesTitle: "What we do best",
